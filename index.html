@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d26">
+  <meta name="description" content="הגל האחרון: הישרדות, קרבות בוס ולימוד רשתות בתחנת חלל">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23181b4a'/><circle cx='16' cy='16' r='13' fill='none' stroke='%23fff1dc' stroke-width='1.500' stroke-dasharray='3 2'/><path d='M4 20c4 0 4-6 8-6s4 6 8 6 4-6 8-6' fill='none' stroke='%23ff7a4a' stroke-width='4' stroke-linecap='round'/></svg>">
+  <title>הגל האחרון</title>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="arrows"></div>
+  <div id="hud" class="hide" dir="ltr">
+    <div id="xp"><i></i><b></b></div>
+    <div id="hp"><i></i><b></b></div>
+    <div id="gear"></div>
+    <div id="clock"></div>
+    <div id="tally"><span id="tK"></span><span id="tC"></span></div>
+    <div id="boss" class="hide" dir="rtl"><b></b><div><i></i></div></div>
+    <div id="combo"></div>
+  </div>
+  <div id="hub" class="hide">
+    <div id="goal"><b></b><span></span></div>
+    <div id="purse"></div>
+    <div id="batt"><em></em><i></i></div>
+    <button id="bUse" type="button" class="hide"></button>
+  </div>
+  <button id="bMenu" type="button" class="hide" aria-label="תפריט">☰</button>
+  <div id="ask" class="hide"></div>
+  <div id="notes" role="status"></div>
+  <div id="big" class="hide"><b></b><span></span></div>
+  <div id="stick" dir="ltr"><i></i></div>
+  <div id="pads" dir="ltr"><button type="button" data-k="ult" aria-label="כוח מיוחד"></button><button type="button" data-k="dash" aria-label="זינוק"></button></div>
+  <div id="hurtv"></div>
+  <div id="say" class="hide"></div>
+  <div id="cards" class="hide"></div>
+  <div id="title" class="hide"></div>
+  <div id="screen" class="hide"></div>
+  <div id="lessonsheet" class="hide"></div>
+  <div id="fade"></div>
+  <div id="wait"><div class="patch"><svg viewBox="0 0 100 40"><path d="M2 28c12 0 12-18 24-18s12 18 24 18 12-18 24-18 12 18 24 18"/></svg></div><b>הגל האחרון</b><span>מתחברים לתחנה...</span></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

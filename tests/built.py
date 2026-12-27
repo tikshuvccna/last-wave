@@ -1,0 +1,3 @@
+from kit import *
+g=Game(740,360,True,url='http://localhost:5221/',save="{started:true,runs:5,coins:16555}"); g.p.tap('#title .go'); g.p.wait_for_timeout(1200); g.js("__lw.app.learn('w7')"); g.p.wait_for_timeout(200)
+g.js("(()=>{const u=__lw.save.units.w7;u.quiz=true;u.step=5;u.medal=2})();document.querySelector('.back').click();__lw.app.learn('w7')"); g.p.locator('.glevel').nth(2).click(); g.p.wait_for_timeout(300); g.shot('built'); print(g.js("(()=>{const r=document.querySelector('.graph').getBoundingClientRect();return [Math.round(r.top),Math.round(r.bottom),innerHeight]})()")); g.js("document.querySelector('.back').click();__lw.ui.note('16,555 נקודות. +40% נזק')"); g.p.wait_for_timeout(200); g.shot('built2'); g.close()
